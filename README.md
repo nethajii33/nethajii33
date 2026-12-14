@@ -6,11 +6,6 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/CSBS-SRM%20Institute%20of%20Science%20and%20Technology-4f46e5?style=flat-square&logo=bookstack&logoColor=white" alt="Academic badge" />
-<img src="https://img.shields.io/badge/Shadow%20Corps%20Internship-2026-6366f1?style=flat-square&logoColor=white" alt="Internship badge" />
-
-<br/>
-
 <img src="https://img.shields.io/badge/Location-Chennai%2C%20Tamil%20Nadu%2C%20India-7c3aed?style=flat-square&logo=googlemaps&logoColor=white" alt="Location badge" />
 
 <br/>
